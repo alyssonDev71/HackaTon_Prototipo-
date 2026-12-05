@@ -1,0 +1,7 @@
+[
+  { "id": 1, "categoria": "Encosta com rachadura", "gravidade": 3, "descricao": "Rachadura no muro de contenção", "lat": -12.9486, "lng": -38.4806 },
+  { "id": 2, "categoria": "Alagamento", "gravidade": 2, "descricao": "Rua alaga a cada chuva forte", "lat": -12.9714, "lng": -38.5108 },
+  { "id": 3, "categoria": "Bueiro entupido", "gravidade": 1, "descricao": "Lixo acumulado na boca de lobo", "lat": -12.9400, "lng": -38.3600 },
+  { "id": 4, "categoria": "Encosta com rachadura", "gravidade": 3, "descricao": "Barranco com sinais de deslizamento", "lat": -12.8700, "lng": -38.4700 },
+  { "id": 5, "categoria": "Alagamento", "gravidade": 2, "descricao": "Água acumulada na avenida", "lat": -12.8970, "lng": -38.4370 }
+]
