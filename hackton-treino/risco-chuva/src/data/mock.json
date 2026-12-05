@@ -1,0 +1,18 @@
+[
+  { "id": 1, "categoria": "Encosta com rachadura", "gravidade": 3, "descricao": "Rachadura no muro de contenção", "lat": -12.9486, "lng": -38.4806 },
+  { "id": 2, "categoria": "Alagamento", "gravidade": 2, "descricao": "Rua alaga a cada chuva forte", "lat": -12.9714, "lng": -38.5108 },
+  { "id": 3, "categoria": "Bueiro entupido", "gravidade": 1, "descricao": "Lixo acumulado na boca de lobo", "lat": -12.9400, "lng": -38.3600 },
+  { "id": 4, "categoria": "Encosta com rachadura", "gravidade": 3, "descricao": "Barranco com sinais de deslizamento", "lat": -12.8700, "lng": -38.4700 },
+  { "id": 5, "categoria": "Alagamento", "gravidade": 2, "descricao": "Água acumulada na avenida", "lat": -12.8970, "lng": -38.4370 },
+  { "id": 6, "categoria": "Alagamento", "gravidade": 2, "descricao": "Água sobe até a calçada quando chove", "lat": -12.9500, "lng": -38.4790 },
+  { "id": 7, "categoria": "Bueiro entupido", "gravidade": 1, "descricao": "Bueiro cheio de folhas e plástico", "lat": -12.9470, "lng": -38.4820 },
+  { "id": 8, "categoria": "Erosão do solo", "gravidade": 2, "descricao": "Terra escorrendo para a rua", "lat": -12.9495, "lng": -38.4825 },
+  { "id": 9, "categoria": "Muro de contenção danificado", "gravidade": 3, "descricao": "Parte do muro desabou", "lat": -12.9478, "lng": -38.4788 },
+  { "id": 10, "categoria": "Árvore com risco de queda", "gravidade": 2, "descricao": "Árvore inclinada sobre a casa", "lat": -12.9490, "lng": -38.4800, "status": "resolvido" },
+  { "id": 11, "categoria": "Alagamento", "gravidade": 2, "descricao": "Cruzamento fica intransitável", "lat": -12.9720, "lng": -38.5100 },
+  { "id": 12, "categoria": "Água da chuva sem escoamento", "gravidade": 1, "descricao": "Poça grande que não escoa", "lat": -12.9705, "lng": -38.5120 },
+  { "id": 13, "categoria": "Local indicado para plantio de árvores", "gravidade": 0, "descricao": "Praça sem nenhuma árvore", "tipoLocal": "Praça", "motivo": "Falta de sombra", "lat": -12.9482, "lng": -38.4800 },
+  { "id": 14, "categoria": "Área com pouca arborização", "gravidade": 0, "descricao": "Calçada muito quente ao meio-dia", "tipoLocal": "Calçada", "motivo": "Calor excessivo", "lat": -12.9492, "lng": -38.4810 },
+  { "id": 15, "categoria": "Local para jardim de chuva", "gravidade": 0, "descricao": "Canteiro largo que poderia absorver água", "tipoLocal": "Canteiro", "motivo": "Melhoria ambiental", "lat": -12.9712, "lng": -38.5105 },
+  { "id": 16, "categoria": "Espaço público que precisa de revitalização", "gravidade": 0, "descricao": "Praça abandonada", "tipoLocal": "Praça", "motivo": "Pouca vegetação", "lat": -12.9300, "lng": -38.4900 }
+]
